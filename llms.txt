@@ -1,0 +1,21 @@
+# Shubham Shrivastava
+
+> Shubham Shrivastava (also spelled Shubham Shrivatava, Shubham Srivastava) is an AI automation and digital operations engineer based in Pune and Bhopal, India. He is the founder of BlinkWear.in and Roopya Technologies, the creator of EmbedEase.in, and the builder of Pune Ganpati LIVE.
+
+## Pages
+- [Home / portfolio](https://www.shubhamshrivastava.online/): projects, experience, skills, FAQ, contact form
+- [About Shubham Shrivastava](https://www.shubhamshrivastava.online/about/): profile, experience, education, research
+- [EmbedEase.in](https://www.shubhamshrivastava.online/embedease/): AI chatbot and growth platform for Indian businesses, from ₹999/month
+- [BlinkWear.in](https://www.shubhamshrivastava.online/blinkwear/): fashion rental and resale marketplace in Pune and Bhopal
+- [Pune Ganpati LIVE](https://www.shubhamshrivastava.online/pune-ganpati-live/): events, festivals and passes in Pune
+- [AI automation in Pune & Bhopal](https://www.shubhamshrivastava.online/ai-automation-pune-bhopal/): n8n, WhatsApp chatbots, Gemini assistants, dashboards
+
+## Key facts
+- Role: AI Automation & Digital Operations Engineer; current work at ANPS Shopping (since Dec 2025)
+- Education: B.Tech Computer Science (Data Science), Oriental College of Technology, 2021–2025
+- Research: "AI-Powered Virtual Project Managers", International Journal of Novel Research and Development (IJNRD), 2025
+- Tools: n8n, WhatsApp Cloud API, Gemini API, Meta and Google Ads, Power BI, SQL, Python, Figma
+- Contact: shubhamshri.1011@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shubham-shrivastava-239975249/
+- GitHub: https://github.com/shubhamshri1011
+- Products: https://embedease.in · https://blinkwear.in · https://puneganpatilive.in
